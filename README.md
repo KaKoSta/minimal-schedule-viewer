@@ -17,7 +17,7 @@ Version **0.2.0**. A lightweight Lovelace custom card for native Home Assistant 
 
 1. Open **HACS** in Home Assistant.
 2. Open the menu (three dots) and select **Custom repositories**.
-3. Add `https://github.com/ka-ko-sta/minimal-schedule-viewer` as a **Dashboard** repository.
+3. Add `https://github.com/KaKoSta/minimal-schedule-viewer` as a **Dashboard** repository.
 4. Search for **Minimal Schedule Viewer** in HACS and download the latest release.
 5. HACS should automatically register the JavaScript resource. If needed, check **Settings → Dashboards → Resources**.
 6. Add a manual dashboard card using the YAML example below.
@@ -34,7 +34,7 @@ Updates can be installed directly through HACS.
 ## Manual installation
 
 1. Copy `minimal-schedule-viewer.js` to `/config/www/minimal-schedule-viewer.js`.
-2. In **Settings → Dashboards → Resources**, add `/local/minimal-schedule-viewer.js?v=0.1.8` as a **JavaScript Module**.
+2. In **Settings → Dashboards → Resources**, add `/local/minimal-schedule-viewer.js?v=0.2.0` as a **JavaScript Module**.
 3. Reload your browser and add a manual card using the example below.
 
 Enable Advanced Mode in your user profile if Resources is hidden. If you just created the `www` directory for the first time, restart Home Assistant once. Copy the updated JS file to `/config/www/minimal-schedule-viewer.js`, then hard-reload the browser. When updating again, increment the resource URL's `v` suffix to invalidate cached copies.
